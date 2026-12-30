@@ -1,6 +1,22 @@
 # ResolveIQ — AI-Powered Customer Support Intelligence Platform
 
+[![Live App](https://img.shields.io/badge/Live%20App-Vercel-000000?style=flat&logo=vercel)](https://resolveiq-pakshajrajput76-1349.vercel.app)
+[![Backend API](https://img.shields.io/badge/Backend%20API-Render-46E3B7?style=flat&logo=render&logoColor=black)](https://resolveiq-94yf.onrender.com/docs)
+[![Health](https://img.shields.io/badge/API%20Health-Check-10B981?style=flat)](https://resolveiq-94yf.onrender.com/health)
+[![CI](https://github.com/PakshajRajput/ResolveIQ/actions/workflows/ci.yml/badge.svg)](https://github.com/PakshajRajput/ResolveIQ/actions)
+
 ResolveIQ is a full-stack SaaS customer support intelligence platform that automates initial ticket triage using **traditional, explainable NLP and Machine Learning** (no external LLM dependency).
+
+## Live Deployment
+
+| Service | URL |
+|---|---|
+| **Web Application (Frontend)** | https://resolveiq-pakshajrajput76-1349.vercel.app |
+| **REST API (Backend)** | https://resolveiq-94yf.onrender.com |
+| **Interactive API Docs (Swagger)** | https://resolveiq-94yf.onrender.com/docs |
+| **Health Check** | https://resolveiq-94yf.onrender.com/health |
+
+> Sign up with **Create account** to get your own private, isolated workspace — or click any sample demo account on the login page. *(Render free tier may take ~30–50s to wake up on the first request.)*
 
 ## Key Features (P0 Complete)
 
