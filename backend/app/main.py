@@ -28,6 +28,12 @@ _rate_buckets: dict[str, list[float]] = defaultdict(list)
 async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=engine)
     loaded = triage_engine.load()
+    try:
+        from scripts.seed import seed
+        seed()
+        logger.info("Idempotent startup seed check completed")
+    except Exception:
+        logger.exception("Startup seed check failed (continuing startup)")
     logger.info("ResolveIQ starting up | model_loaded=%s | version=%s", loaded, triage_engine.model_version)
     yield
     logger.info("ResolveIQ shutting down")
