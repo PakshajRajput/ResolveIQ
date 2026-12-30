@@ -1,0 +1,825 @@
+{
+  "model_version": "v1.0.0",
+  "trained_at": "2026-12-30T15:41:21.161047+00:00",
+  "dataset_name": "support_tickets_dataset.csv",
+  "dataset_size": 1111,
+  "test_size": 223,
+  "category": {
+    "task": "category",
+    "selected_algorithm": "Logistic Regression",
+    "labels": [
+      "Account & Access",
+      "Billing & Payments",
+      "Feature Request",
+      "Refund & Cancellation",
+      "Shipping & Delivery",
+      "Technical Issue"
+    ],
+    "models": [
+      {
+        "algorithm": "Multinomial Naive Bayes",
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "report": {
+          "Account & Access": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "Billing & Payments": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Feature Request": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 29.0
+          },
+          "Refund & Cancellation": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Shipping & Delivery": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "Technical Issue": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            36,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            38,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            29,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            38,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            41,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            41
+          ]
+        ],
+        "labels": [
+          "Account & Access",
+          "Billing & Payments",
+          "Feature Request",
+          "Refund & Cancellation",
+          "Shipping & Delivery",
+          "Technical Issue"
+        ],
+        "is_selected": false
+      },
+      {
+        "algorithm": "Logistic Regression",
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "report": {
+          "Account & Access": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "Billing & Payments": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Feature Request": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 29.0
+          },
+          "Refund & Cancellation": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Shipping & Delivery": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "Technical Issue": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            36,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            38,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            29,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            38,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            41,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            41
+          ]
+        ],
+        "labels": [
+          "Account & Access",
+          "Billing & Payments",
+          "Feature Request",
+          "Refund & Cancellation",
+          "Shipping & Delivery",
+          "Technical Issue"
+        ],
+        "is_selected": true
+      },
+      {
+        "algorithm": "Linear SVM",
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "report": {
+          "Account & Access": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "Billing & Payments": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Feature Request": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 29.0
+          },
+          "Refund & Cancellation": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Shipping & Delivery": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "Technical Issue": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            36,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            38,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            29,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            38,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            41,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            41
+          ]
+        ],
+        "labels": [
+          "Account & Access",
+          "Billing & Payments",
+          "Feature Request",
+          "Refund & Cancellation",
+          "Shipping & Delivery",
+          "Technical Issue"
+        ],
+        "is_selected": false
+      },
+      {
+        "algorithm": "Random Forest",
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "report": {
+          "Account & Access": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 36.0
+          },
+          "Billing & Payments": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Feature Request": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 29.0
+          },
+          "Refund & Cancellation": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 38.0
+          },
+          "Shipping & Delivery": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "Technical Issue": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            36,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            38,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            29,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            38,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            41,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            41
+          ]
+        ],
+        "labels": [
+          "Account & Access",
+          "Billing & Payments",
+          "Feature Request",
+          "Refund & Cancellation",
+          "Shipping & Delivery",
+          "Technical Issue"
+        ],
+        "is_selected": false
+      }
+    ]
+  },
+  "priority": {
+    "task": "priority",
+    "selected_algorithm": "Random Forest",
+    "labels": [
+      "Critical",
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "models": [
+      {
+        "algorithm": "Multinomial Naive Bayes",
+        "accuracy": 0.5516,
+        "macro_precision": 0.5661,
+        "macro_recall": 0.5486,
+        "macro_f1": 0.5532,
+        "weighted_f1": 0.5569,
+        "report": {
+          "Critical": {
+            "precision": 0.54,
+            "recall": 0.627906976744186,
+            "f1-score": 0.5806451612903226,
+            "support": 43.0
+          },
+          "High": {
+            "precision": 0.6219512195121951,
+            "recall": 0.5930232558139535,
+            "f1-score": 0.6071428571428571,
+            "support": 86.0
+          },
+          "Low": {
+            "precision": 0.7575757575757576,
+            "recall": 0.5813953488372093,
+            "f1-score": 0.6578947368421053,
+            "support": 43.0
+          },
+          "Medium": {
+            "precision": 0.3448275862068966,
+            "recall": 0.39215686274509803,
+            "f1-score": 0.3669724770642202,
+            "support": 51.0
+          },
+          "accuracy": 0.5515695067264574,
+          "macro avg": {
+            "precision": 0.5660886408237124,
+            "recall": 0.5486206110351117,
+            "f1-score": 0.5531638080848763,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 0.5689227325128166,
+            "recall": 0.5515695067264574,
+            "f1-score": 0.5568928146379164,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            27,
+            10,
+            1,
+            5
+          ],
+          [
+            9,
+            51,
+            2,
+            24
+          ],
+          [
+            4,
+            5,
+            25,
+            9
+          ],
+          [
+            10,
+            16,
+            5,
+            20
+          ]
+        ],
+        "labels": [
+          "Critical",
+          "High",
+          "Low",
+          "Medium"
+        ],
+        "is_selected": false
+      },
+      {
+        "algorithm": "Logistic Regression",
+        "accuracy": 0.5561,
+        "macro_precision": 0.5724,
+        "macro_recall": 0.5751,
+        "macro_f1": 0.5644,
+        "weighted_f1": 0.563,
+        "report": {
+          "Critical": {
+            "precision": 0.5957446808510638,
+            "recall": 0.6511627906976745,
+            "f1-score": 0.6222222222222222,
+            "support": 43.0
+          },
+          "High": {
+            "precision": 0.7241379310344828,
+            "recall": 0.4883720930232558,
+            "f1-score": 0.5833333333333334,
+            "support": 86.0
+          },
+          "Low": {
+            "precision": 0.6086956521739131,
+            "recall": 0.6511627906976745,
+            "f1-score": 0.6292134831460674,
+            "support": 43.0
+          },
+          "Medium": {
+            "precision": 0.3611111111111111,
+            "recall": 0.5098039215686274,
+            "f1-score": 0.42276422764227645,
+            "support": 51.0
+          },
+          "accuracy": 0.5560538116591929,
+          "macro avg": {
+            "precision": 0.5724223437926427,
+            "recall": 0.575125398996808,
+            "f1-score": 0.5643833165859748,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 0.5940962468865748,
+            "recall": 0.5560538116591929,
+            "f1-score": 0.5629568502567678,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            28,
+            5,
+            1,
+            9
+          ],
+          [
+            7,
+            42,
+            7,
+            30
+          ],
+          [
+            4,
+            4,
+            28,
+            7
+          ],
+          [
+            8,
+            7,
+            10,
+            26
+          ]
+        ],
+        "labels": [
+          "Critical",
+          "High",
+          "Low",
+          "Medium"
+        ],
+        "is_selected": false
+      },
+      {
+        "algorithm": "Linear SVM",
+        "accuracy": 0.5695,
+        "macro_precision": 0.5931,
+        "macro_recall": 0.5472,
+        "macro_f1": 0.5614,
+        "weighted_f1": 0.5617,
+        "report": {
+          "Critical": {
+            "precision": 0.7878787878787878,
+            "recall": 0.6046511627906976,
+            "f1-score": 0.6842105263157895,
+            "support": 43.0
+          },
+          "High": {
+            "precision": 0.5391304347826087,
+            "recall": 0.7209302325581395,
+            "f1-score": 0.6169154228855721,
+            "support": 86.0
+          },
+          "Low": {
+            "precision": 0.7297297297297297,
+            "recall": 0.627906976744186,
+            "f1-score": 0.675,
+            "support": 43.0
+          },
+          "Medium": {
+            "precision": 0.3157894736842105,
+            "recall": 0.23529411764705882,
+            "f1-score": 0.2696629213483146,
+            "support": 51.0
+          },
+          "accuracy": 0.5695067264573991,
+          "macro avg": {
+            "precision": 0.5931321065188342,
+            "recall": 0.5471956224350205,
+            "f1-score": 0.561447217637419,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 0.5727697166204725,
+            "recall": 0.5695067264573991,
+            "f1-score": 0.5616752824596511,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            26,
+            10,
+            1,
+            6
+          ],
+          [
+            4,
+            62,
+            4,
+            16
+          ],
+          [
+            1,
+            11,
+            27,
+            4
+          ],
+          [
+            2,
+            32,
+            5,
+            12
+          ]
+        ],
+        "labels": [
+          "Critical",
+          "High",
+          "Low",
+          "Medium"
+        ],
+        "is_selected": false
+      },
+      {
+        "algorithm": "Random Forest",
+        "accuracy": 0.5605,
+        "macro_precision": 0.6165,
+        "macro_recall": 0.5726,
+        "macro_f1": 0.5782,
+        "weighted_f1": 0.5723,
+        "report": {
+          "Critical": {
+            "precision": 0.7741935483870968,
+            "recall": 0.5581395348837209,
+            "f1-score": 0.6486486486486487,
+            "support": 43.0
+          },
+          "High": {
+            "precision": 0.6615384615384615,
+            "recall": 0.5,
+            "f1-score": 0.5695364238410596,
+            "support": 86.0
+          },
+          "Low": {
+            "precision": 0.6666666666666666,
+            "recall": 0.6046511627906976,
+            "f1-score": 0.6341463414634146,
+            "support": 43.0
+          },
+          "Medium": {
+            "precision": 0.36363636363636365,
+            "recall": 0.6274509803921569,
+            "f1-score": 0.460431654676259,
+            "support": 51.0
+          },
+          "accuracy": 0.5605381165919282,
+          "macro avg": {
+            "precision": 0.6165087600571472,
+            "recall": 0.5725604195166438,
+            "f1-score": 0.5781907671573454,
+            "support": 223.0
+          },
+          "weighted avg": {
+            "precision": 0.6161199618164755,
+            "recall": 0.5605381165919282,
+            "f1-score": 0.5722974502853769,
+            "support": 223.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            24,
+            8,
+            0,
+            11
+          ],
+          [
+            4,
+            43,
+            4,
+            35
+          ],
+          [
+            0,
+            7,
+            26,
+            10
+          ],
+          [
+            3,
+            7,
+            9,
+            32
+          ]
+        ],
+        "labels": [
+          "Critical",
+          "High",
+          "Low",
+          "Medium"
+        ],
+        "is_selected": true
+      }
+    ]
+  }
+}

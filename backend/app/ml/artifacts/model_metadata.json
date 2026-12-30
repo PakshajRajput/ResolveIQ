@@ -1,0 +1,27 @@
+{
+  "model_version": "v1.0.0",
+  "trained_at": "2026-12-30T15:41:21.161047+00:00",
+  "dataset_name": "support_tickets_dataset.csv",
+  "dataset_size": 1111,
+  "train_size": 888,
+  "test_size": 223,
+  "random_seed": 42,
+  "category_algorithm": "Logistic Regression",
+  "priority_algorithm": "Random Forest",
+  "categories": [
+    "Account & Access",
+    "Billing & Payments",
+    "Feature Request",
+    "Refund & Cancellation",
+    "Shipping & Delivery",
+    "Technical Issue"
+  ],
+  "priorities": [
+    "Critical",
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "synthetic_dataset": true,
+  "note": "Trained on local reproducible synthetic customer support dataset. Replace CSV to retrain on real historical tickets."
+}
